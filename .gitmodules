@@ -11,6 +11,9 @@
 [submodule "derappp"]
 	path = derappp
 	url = https://github.com/agroscope-ch/derappp
+[submodule "dm"]
+	path = dm
+	url = https://github.com/cynkra/dm
 [submodule "sqlparseR"]
 	path = sqlparseR
 	url = https://github.com/agroscope-ch/sqlparser
